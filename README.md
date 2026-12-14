@@ -16,7 +16,14 @@ approved in the first place.** That's what the visual review is for.
 
 ## Try the swap
 
-From the repository root, no installation required:
+On macOS or Linux, [download the v0.1.0 source ZIP](https://github.com/areteosis-ui/post-preflight/archive/refs/tags/v0.1.0.zip) and unzip it. If you unzipped it in Downloads, open Terminal and run:
+
+```sh
+cd ~/Downloads/post-preflight-0.1.0
+python3 --version
+```
+
+Use Python 3.11 or newer. If you unzipped elsewhere, change into that extracted folder instead. If you cloned the repository, change into your clone. Run the commands below from the folder containing this README; you do not need to install the package.
 
 ```sh
 python3 -m post_preflight review demo/queue.csv --root demo --out review.html
