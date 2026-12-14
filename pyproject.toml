@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "post-preflight"
+version = "0.1.0"
+description = "Check that local media and captions still match the pairs a human approved."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = []
+keywords = ["captions", "csv", "media", "publishing", "preflight"]
+classifiers = [
+  "Environment :: Console",
+  "Programming Language :: Python :: 3 :: Only",
+  "Topic :: Multimedia",
+]
+
+[project.scripts]
+post-preflight = "post_preflight.cli:main"
+
+[tool.setuptools]
+packages = ["post_preflight"]

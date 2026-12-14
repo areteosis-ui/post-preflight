@@ -1,0 +1,4 @@
+include CHANGELOG.md CONTRIBUTING.md
+include demo/queue.csv demo/swapped.csv
+include demo/media/red-mug.png demo/media/blue-bike.png demo/media/green-chair.png
+include tests/__init__.py tests/test*.py

@@ -1,0 +1,22 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.pytest_cache/
+.coverage
+build/
+dist/
+.DS_Store
+.env
+.env.*
+
+# Keep real queues and reviews outside the checkout. Demo inputs are public.
+private/
+*.csv
+!demo/*.csv
+*.html
+approved*.json
+*.mp4
+*.mov
+*.m4v
+*.webm
